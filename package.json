@@ -46,7 +46,7 @@
     "THIRD-PARTY.md"
   ],
   "engines": {
-    "node": ">=24"
+    "node": ">=24.20"
   },
   "scripts": {
     "build": "obuild",
